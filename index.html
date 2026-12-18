@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Users Directory</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1> Users Directory</h1>
+    <p id="total">Total Users: 0</p>
+  </header>
+
+  <div class="controls">
+    <input type="text" id="searchInput" placeholder="Search by name...">
+    <button id="reloadBtn"> Reload Users</button>
+  </div>
+
+  <p id="loading">Loading users... Please wait </p>
+  <p id="error" class="hidden"></p>
+
+  <div id="usersContainer" class="users-container"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
